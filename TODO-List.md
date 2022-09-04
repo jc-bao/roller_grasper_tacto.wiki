@@ -10,4 +10,7 @@
 
 # L2
 
+- [ ] Surface visualization
+- [ ] Manifold kernel
+
 # L3
